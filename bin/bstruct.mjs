@@ -6,7 +6,7 @@ import { diffBinaries, formatDiffReport } from "../src/diff.mjs";
 import { generateCode } from "../src/codegen.mjs";
 import { startWorkbench } from "../src/workbench.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 function printHelp() {
   console.log(`binary-struct-lab (bstruct) v${VERSION}

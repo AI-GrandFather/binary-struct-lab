@@ -17,6 +17,16 @@ Zero-dependency declarative binary file-format reverse-engineering workbench, in
 
 ---
 
+![Terminal demo of binary-struct-lab](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/binary-struct-lab inspect marble.png
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Quick Start
 
 ```bash

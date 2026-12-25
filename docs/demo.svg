@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 917 600" width="917" height="600" role="img" aria-label="Terminal output of bstruct inspect marble.png">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3;white-space:pre}.l{opacity:0;animation:a .15s ease-out forwards}@keyframes a{to{opacity:1}}@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}}</style>
+<rect width="917" height="600" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="20" y="60" style="fill:#7ee787">$</text><text x="36.86" y="60" font-weight="700">bstruct inspect marble.png</text>
+<g class="l" style="animation-delay:0.50s"><text x="20.0" y="92" textLength="607.0" lengthAdjust="spacingAndGlyphs">File: marble.png (12992 bytes) | Format: PNG Image (ISO/IEC 15948) [png]</text></g>
+<g class="l" style="animation-delay:0.60s"><text x="20.0" y="132" textLength="362.5" lengthAdjust="spacingAndGlyphs">png (png): png (12992 bytes)  [0x0..0x32c0]</text></g>
+<g class="l" style="animation-delay:0.65s"><text x="20.0" y="152" textLength="177.0" lengthAdjust="spacingAndGlyphs">  signature (magic): </text><text x="197.0" y="152" textLength="16.9" lengthAdjust="spacingAndGlyphs" style="fill:#7ee787" font-weight="700">OK</text><text x="213.9" y="152" textLength="320.3" lengthAdjust="spacingAndGlyphs"> [89 50 4E 47 0D 0A 1A 0A]  [0x0..0x8]</text></g>
+<g class="l" style="animation-delay:0.70s"><text x="20.0" y="172" textLength="379.3" lengthAdjust="spacingAndGlyphs">  chunks (Chunk[3]): [3 items]  [0x8..0x32c0]</text></g>
+<g class="l" style="animation-delay:0.75s"><text x="20.0" y="192" textLength="387.8" lengthAdjust="spacingAndGlyphs">    [0] (Chunk): Chunk (25 bytes)  [0x8..0x21]</text></g>
+<g class="l" style="animation-delay:0.80s"><text x="20.0" y="212" textLength="303.5" lengthAdjust="spacingAndGlyphs">      length (u32be): 13  [0x8..0xc]</text></g>
+<g class="l" style="animation-delay:0.85s"><text x="20.0" y="232" textLength="328.8" lengthAdjust="spacingAndGlyphs">      type (ascii): "IHDR"  [0xc..0x10]</text></g>
+<g class="l" style="animation-delay:0.90s"><text x="20.0" y="252" textLength="404.6" lengthAdjust="spacingAndGlyphs">      data (IHDR): IHDR (13 bytes)  [0x10..0x1d]</text></g>
+<g class="l" style="animation-delay:0.95s"><text x="20.0" y="272" textLength="328.8" lengthAdjust="spacingAndGlyphs">        width (u32be): 64  [0x10..0x14]</text></g>
+<g class="l" style="animation-delay:1.00s"><text x="20.0" y="292" textLength="337.2" lengthAdjust="spacingAndGlyphs">        height (u32be): 64  [0x14..0x18]</text></g>
+<g class="l" style="animation-delay:1.05s"><text x="20.0" y="312" textLength="320.3" lengthAdjust="spacingAndGlyphs">        bitDepth (u8): 8  [0x18..0x19]</text></g>
+<g class="l" style="animation-delay:1.10s"><text x="20.0" y="332" textLength="387.8" lengthAdjust="spacingAndGlyphs">        colorType (u8): RGBA (6)  [0x19..0x1a]</text></g>
+<g class="l" style="animation-delay:1.15s"><text x="20.0" y="352" textLength="547.9" lengthAdjust="spacingAndGlyphs">        compressionMethod (u8): Deflate/Inflate (0)  [0x1a..0x1b]</text></g>
+<g class="l" style="animation-delay:1.20s"><text x="20.0" y="372" textLength="446.8" lengthAdjust="spacingAndGlyphs">        filterMethod (u8): Adaptive (0)  [0x1b..0x1c]</text></g>
+<g class="l" style="animation-delay:1.25s"><text x="20.0" y="392" textLength="438.4" lengthAdjust="spacingAndGlyphs">        interlaceMethod (u8): None (0)  [0x1c..0x1d]</text></g>
+<g class="l" style="animation-delay:1.30s"><text x="20.0" y="412" textLength="421.5" lengthAdjust="spacingAndGlyphs">      crc (u32be): 2859037150 (0xAA6971DE) [CRC32 </text><text x="441.5" y="412" textLength="16.9" lengthAdjust="spacingAndGlyphs" style="fill:#7ee787" font-weight="700">OK</text><text x="458.4" y="412" textLength="126.4" lengthAdjust="spacingAndGlyphs">]  [0x1d..0x21]</text></g>
+<g class="l" style="animation-delay:1.35s"><text x="20.0" y="432" textLength="438.4" lengthAdjust="spacingAndGlyphs">    [1] (Chunk): Chunk (12947 bytes)  [0x21..0x32b4]</text></g>
+<g class="l" style="animation-delay:1.40s"><text x="20.0" y="452" textLength="421.5" lengthAdjust="spacingAndGlyphs">      length (u32be): 12935 (0x3287)  [0x21..0x25]</text></g>
+<g class="l" style="animation-delay:1.45s"><text x="20.0" y="472" textLength="337.2" lengthAdjust="spacingAndGlyphs">      type (ascii): "IDAT"  [0x25..0x29]</text></g>
+<g class="l" style="animation-delay:1.50s"><text x="20.0" y="492" textLength="851.4" lengthAdjust="spacingAndGlyphs">      data (bytes): 78 9C 25 9B 77 9C 5D 75 99 FF DF E7 F6 DE CB F4 ... (12935 bytes)  [0x29..0x32b0]</text></g>
+<g class="l" style="animation-delay:1.55s"><text x="20.0" y="512" textLength="421.5" lengthAdjust="spacingAndGlyphs">      crc (u32be): 3729231563 (0xDE478ECB) [CRC32 </text><text x="441.5" y="512" textLength="16.9" lengthAdjust="spacingAndGlyphs" style="fill:#7ee787" font-weight="700">OK</text><text x="458.4" y="512" textLength="160.2" lengthAdjust="spacingAndGlyphs">]  [0x32b0..0x32b4]</text></g>
+<g class="l" style="animation-delay:1.60s"><text x="20.0" y="532" textLength="429.9" lengthAdjust="spacingAndGlyphs">    [2] (Chunk): Chunk (12 bytes)  [0x32b4..0x32c0]</text></g>
+<g class="l" style="animation-delay:1.65s"><text x="20.0" y="552" textLength="345.6" lengthAdjust="spacingAndGlyphs">      length (u32be): 0  [0x32b4..0x32b8]</text></g>
+<g class="l" style="animation-delay:1.70s"><text x="20.0" y="572" textLength="8.4" lengthAdjust="spacingAndGlyphs" style="fill:#8b949e">…</text></g>
+</svg>

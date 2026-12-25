@@ -374,7 +374,7 @@ await test("11. CLI commands (formats, inspect --json, diff, codegen --out, --ve
   const cli = join(process.cwd(), "bin/bstruct.mjs");
   try {
     const ver = execFileSync(process.execPath, [cli, "--version"], { encoding: "utf8" }).trim();
-    assert.equal(ver, "1.0.0");
+    assert.equal(ver, "1.1.0");
 
     const fmts = JSON.parse(execFileSync(process.execPath, [cli, "formats", "--json"], { encoding: "utf8" }));
     assert.equal(fmts.length, 5);
