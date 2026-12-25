@@ -1,0 +1,39 @@
+{
+  "name": "binary-struct-lab",
+  "version": "1.0.0",
+  "description": "Zero-dependency declarative binary file-format reverse-engineering workbench, interactive hex-to-AST dissector, semantic field-level binary diff engine, and multi-language parser code generator (TypeScript, Python, C).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "bstruct": "./bin/bstruct.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "workbench": "node bin/bstruct.mjs workbench"
+  },
+  "keywords": [
+    "binary-parser",
+    "reverse-engineering",
+    "hex-editor",
+    "file-formats",
+    "binary-diff",
+    "code-generator",
+    "dissector",
+    "elf",
+    "png",
+    "nodejs"
+  ],
+  "author": "Mian Muhammad Athar <https://atharbuilds.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/binary-struct-lab.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/binary-struct-lab#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

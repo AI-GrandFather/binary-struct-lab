@@ -1,0 +1,10 @@
+binary-parser
+reverse-engineering
+hex-editor
+file-formats
+binary-diff
+code-generator
+dissector
+elf
+kaitai-alternative
+nodejs
