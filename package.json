@@ -8,7 +8,7 @@
     ".": "./src/index.mjs"
   },
   "bin": {
-    "bstruct": "./bin/bstruct.mjs"
+    "bstruct": "bin/bstruct.mjs"
   },
   "scripts": {
     "test": "node test/run.mjs",
@@ -30,7 +30,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/binary-struct-lab.git"
+    "url": "git+https://github.com/AI-GrandFather/binary-struct-lab.git"
   },
   "homepage": "https://github.com/AI-GrandFather/binary-struct-lab#readme",
   "engines": {
