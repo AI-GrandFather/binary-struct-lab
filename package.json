@@ -26,7 +26,7 @@
     "png",
     "nodejs"
   ],
-  "author": "Mian Muhammad Athar <https://atharbuilds.com>",
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -35,5 +35,8 @@
   "homepage": "https://github.com/AI-GrandFather/binary-struct-lab#readme",
   "engines": {
     "node": ">=20.0.0"
+  },
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/binary-struct-lab/issues"
   }
 }

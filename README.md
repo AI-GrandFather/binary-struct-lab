@@ -1,5 +1,10 @@
 # binary-struct-lab
 
+[![CI](https://github.com/AI-GrandFather/binary-struct-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/binary-struct-lab/actions/workflows/ci.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
+
 Zero-dependency declarative binary file-format reverse-engineering workbench, interactive Hex-to-AST dissector, semantic field-level binary diff engine, and multi-language parser code generator (**TypeScript**, **Python 3**, and **C11**).
 
 - **Zero npm dependencies** — pure ESM Node.js (20+), built-in `node:http` & `node:zlib` only
